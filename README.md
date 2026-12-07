@@ -13,7 +13,13 @@ independently in [afermg/kotva](https://github.com/afermg/kotva).
 
 ## Installation
 
-From the Kotva repository root:
+Install the released package:
+
+```bash
+python -m pip install kotva
+```
+
+For development, install from the Kotva repository root:
 
 ```bash
 python -m pip install .
